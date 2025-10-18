@@ -1,0 +1,247 @@
+/* --- Global Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  margin-bottom: 16px;
+}
+
+section {
+  padding: 60px 20px;
+  opacity: 0;
+  animation: fadeInUp 0.8s forwards;
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Header & Footer --- */
+header,
+footer {
+  background: #3b82f6;
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header h1 {
+  font-weight: 600;
+  color: #fff;
+}
+
+nav a {
+  margin-left: 20px;
+  font-weight: 500;
+  transition: 0.3s;
+  color: #fff;
+}
+
+nav a:hover {
+  color: #e0f2fe;
+  transform: scale(1.05);
+}
+
+/* --- Hero Section --- */
+.hero {
+  text-align: center;
+  padding: 120px 20px 80px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  animation: slideIn 1s ease forwards;
+}
+
+@keyframes slideIn {
+  0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #2563eb;
+}
+
+/* --- Grids --- */
+.course-grid,
+.student-grid,
+.placement-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+/* --- Course Cards --- */
+.course-card {
+  flex: 1 1 calc(30% - 16px);
+  background: #e0f2fe;
+  border: 2px solid #3b82f6;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: scale(1.08);
+  border-color: #2563eb;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Student Cards --- */
+.student-card {
+  flex: 1 1 calc(30% - 16px);
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.student-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #000;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.student-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* --- Placement Cards --- */
+.placement-card {
+  flex: 1 1 calc(30% - 16px);
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  position: relative;
+  transition: 0.3s;
+}
+
+.placement-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.placement-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* --- About Section --- */
+.about-institute {
+  background: #f3f4f6;
+  padding: 40px;
+  border-radius: 12px;
+  margin: 40px 0;
+}
+
+.about-institute p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+/* --- Contact Section --- */
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-info p {
+  font-weight: 500;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+/* --- Responsive --- */
+@media (max-width: 900px) {
+  .course-card,
+  .student-card,
+  .placement-card {
+    flex: 1 1 calc(45% - 16px);
+  }
+}
+
+@media (max-width: 600px) {
+  .course-card,
+  .student-card,
+  .placement-card {
+    flex: 1 1 100%;
+  }
+
+  nav a {
+    margin-left: 12px;
+  }
+}
